@@ -5,7 +5,7 @@
 <meta name="description" content="Miya Beauty Aesthetic — personalised aesthetic care in Bukit Jalil, Kuala Lumpur.">
 <title>Miya Beauty Aesthetic | Bukit Jalil</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#302e2b;--muted:#77716b;--paper:#fbfaf8;--cream:#f0ece6;--line:#e5dfd8;--accent:#8b8177;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.75 var(--sans);zoom:1.2}a{color:inherit;text-decoration:none}.announce{text-align:center;background:#393633;color:#fff;padding:8px;font-size:9px;letter-spacing:2px;text-transform:uppercase}
@@ -81,6 +81,106 @@ nav .book{padding:12.96px 19.44px}
  nav{gap:8.64px}
  nav a{font-size:10.8px;padding:8.64px 0}
  .language-switch{margin-left:auto;margin-right:8.64px;gap:9.72px}
+}
+
+
+/* MIYA — feminine editorial art direction */
+:root{
+ --ink:#292824;
+ --muted:#77736c;
+ --paper:#fcfbf8;
+ --cream:#f3f0e9;
+ --line:#e6e1d8;
+ --accent:#9a8b78;
+ --serif:'Cormorant Garamond',Georgia,serif;
+ --sans:'DM Sans',Arial,sans-serif;
+}
+body{background:var(--paper);color:var(--ink);letter-spacing:.01em}
+.announce{background:#e9e4da;color:#625b51;letter-spacing:2.4px;font-size:9px}
+header{background:rgba(252,251,248,.96);border-bottom:1px solid #e9e4dc}
+.logo{font-family:var(--serif);font-size:34px!important;letter-spacing:3px;font-weight:500}
+.logo small{font-family:var(--sans);font-size:8px!important;letter-spacing:4.2px;color:#8b8175}
+nav a{font-size:10px!important;letter-spacing:1.35px;color:#5e5a53}
+nav a.active,nav a:hover{border-color:#9a8b78}
+nav .book{background:#383630;color:#fff;border-color:#383630;padding:12px 19px!important;letter-spacing:1.2px}
+.hero{background:#f0ede6;min-height:620px;grid-template-columns: .94fr 1.06fr;position:relative}
+.hero-copy{padding-top:105px;padding-bottom:105px;position:relative}
+.eyebrow{font-size:9px;letter-spacing:3.1px;color:#968875;font-weight:600}
+.heading{font-family:var(--serif);font-weight:400;letter-spacing:-.7px;line-height:1.02}
+.hero .heading{font-size:clamp(52px,6vw,82px);margin:21px 0}
+.hero-copy>p{font-size:13px;line-height:1.95;max-width:420px;color:#777168}
+.hero-photo{min-height:620px;background:#e4ded3;position:relative}
+.hero-photo:after{content:"MIYA BEAUTY AESTHETIC";position:absolute;right:18px;bottom:16px;color:#fff;font-size:8px;letter-spacing:3px;text-shadow:0 1px 5px rgba(0,0,0,.2)}
+.btn{background:#383630;border-color:#383630;border-radius:0;padding:13px 21px;font-size:9px;letter-spacing:1.8px;transition:all .25s ease}
+.btn:hover{background:transparent;border-color:#8f8374;color:#383630}
+.section{padding-top:104px;padding-bottom:104px}
+.intro{max-width:900px}
+.intro .heading,.center .heading{font-size:clamp(44px,5vw,66px)}
+.intro .sub,.center .sub{font-size:13px;line-height:2}
+.values{background:transparent;border:0;gap:0;margin-top:55px}
+.value{background:transparent;border-top:1px solid #dcd5ca;padding:27px 18px}
+.value b{font:400 42px/1 var(--serif);color:#9a8b78}
+.value span{font-size:9px;letter-spacing:1.5px;color:#746e64}
+.soft{background:#f4f1eb}
+.split{gap:10%}
+.photo{height:500px;background:#e6e0d7;overflow:hidden}
+.photo img,.hero-photo img{filter:saturate(.82);transition:transform .8s ease}
+.photo:hover img{transform:scale(1.025)}
+.split .heading{font-size:clamp(42px,4.6vw,62px)}
+.split .sub{font-size:13px;line-height:2}
+.cards{gap:13px;margin-top:48px}
+.card{background:#fdfcf9;border:1px solid #e6e0d6;padding:30px 27px;min-height:230px;transition:background .25s,border-color .25s}
+.card:hover{background:#f4f0e9;border-color:#cfc4b5}
+.card small{font-size:9px;letter-spacing:2px;color:#9a8b78}
+.card h3{font:500 30px/1.1 var(--serif);margin:22px 0 11px}
+.card p{font-size:12px;line-height:1.9;color:#777168}
+.card a{font-size:9px;letter-spacing:1.5px;color:#625b51}
+.portfolio-folders{gap:13px;max-width:960px}
+.portfolio-folder{background:#fdfcf9;border-color:#e6e0d6;min-height:116px;padding:14px 16px;border-radius:0;transition:background .25s,border-color .25s,transform .25s}
+.portfolio-folder:hover{background:#f3efe8;border-color:#cfc4b5;transform:translateY(-2px)}
+.folder-icon{font-size:25px;color:#a3937e}
+.folder-name{font:500 23px/1.15 var(--serif);color:#37342f}
+.portfolio-thumb{width:94px;height:86px;flex-basis:94px;object-fit:cover;filter:saturate(.78)}
+.portfolio-folder small{font-size:8px;letter-spacing:1.5px;color:#a09280}
+.steps{gap:24px}
+.step{border-top:1px solid #d5cdbf;padding-top:18px}
+.step strong{font:400 36px var(--serif);color:#a08f7b}
+.step h3{font:500 27px var(--serif);color:#38352f}
+.step p{font-size:12px;line-height:1.9;color:#777168}
+.faq details{border-color:#e2dcd2;padding:20px 0}
+summary{font:500 25px var(--serif);color:#38352f}
+.faq p{font-size:12px;line-height:1.9}
+.cta{background:#eee9e0;padding:68px 5%}
+.cta h2{font:500 42px/1.12 var(--serif)}
+.cta p{font-size:12px;line-height:1.9}
+.contact{background:#eeeae2;color:#302e29}
+.contact .eyebrow{color:#968875}
+.contact .heading{font-size:clamp(48px,5vw,70px)}
+.contact .sub,.contact p{color:#706b62}
+.contact-card{border:1px solid #d8d0c4;padding:34px;background:rgba(255,255,255,.32)}
+.contact-card .btn{background:#383630;color:#fff;border-color:#383630}
+.contact-card .btn:hover{background:transparent;color:#383630}
+.contact-card h2{font-family:var(--serif)!important;font-size:39px!important}
+.footer{background:#e6e0d6;color:#6d665c;border-top:1px solid #d9d1c5;font-size:8px;letter-spacing:1.4px}
+.note{font-size:10px;line-height:1.8;color:#81796e}
+@media(max-width:760px){
+ .hero{grid-template-columns:1fr;min-height:0}
+ .hero-copy{padding:70px 7% 62px}
+ .hero .heading{font-size:58px}
+ .hero-photo{min-height:390px}
+ .section{padding-top:76px;padding-bottom:76px}
+ .photo{height:390px}
+ .cards{gap:10px}
+ .card{padding:23px 19px}
+ .portfolio-folder{min-height:102px}
+ .portfolio-thumb{width:82px;height:76px;flex-basis:82px}
+ .contact-card{padding:25px}
+ .cta h2{font-size:36px}
+}
+@media(max-width:480px){
+ .hero .heading{font-size:50px}
+ .hero-photo{min-height:330px}
+ .portfolio-folder .folder-name{font-size:20px}
 }
 
 </style>
