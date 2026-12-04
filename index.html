@@ -291,13 +291,115 @@ summary{font:500 23px var(--sans);letter-spacing:-.5px}
  .portfolio-folder .folder-name{font-size:19px}
 }
 
+
+/* MIYA — quiet luxury editorial direction, inspired by the supplied visual reference */
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600;6..96,400&family=DM+Sans:wght@400;500;600;700&display=swap');
+:root{
+ --ink:#29231f;
+ --muted:#766d64;
+ --paper:#f7f4ee;
+ --cream:#e9e2d8;
+ --line:#d8cfc3;
+ --accent:#8b7968;
+ --serif:'Bodoni Moda','Cormorant Garamond',Georgia,serif;
+ --sans:'DM Sans',Arial,sans-serif;
+}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans)}
+.announce{background:#d9cfc2;color:#4d4238;font-size:8px;letter-spacing:3px;padding:9px}
+header{background:rgba(247,244,238,.95);border-bottom:1px solid #ddd4c9}
+.logo{font-family:var(--serif)!important;font-size:31px!important;font-weight:400!important;letter-spacing:3px}
+.logo small{font-family:var(--sans);font-size:7px!important;letter-spacing:4px;color:#88796a}
+nav a{font-size:9px!important;letter-spacing:1.8px;color:#5e5349}
+nav .book{background:#332a24;border-color:#332a24;color:#f7f4ee}
+.hero{background:#d9cfc2;grid-template-columns:.93fr 1.07fr;min-height:690px;position:relative;overflow:hidden}
+.hero-copy{padding:100px 7% 80px max(7%,calc((100vw - 1100px)/2));position:relative;z-index:2}
+.hero .eyebrow{font-size:8px;letter-spacing:3px;color:#645448}
+.editorial-hero-title{font-family:var(--serif)!important;font-weight:400!important;text-transform:uppercase;letter-spacing:-4px!important;line-height:.76!important;font-size:clamp(76px,10vw,138px)!important;margin:34px 0 32px!important;color:#fff}
+.editorial-hero-title span{display:block;font-weight:400}
+.editorial-hero-title em{display:block;font-style:italic;font-weight:400;text-transform:none;font-size:1.02em;letter-spacing:-5px;margin-left:7%;margin-top:14px}
+.hero-copy>p{font-size:12px;line-height:2;max-width:340px;color:#51473f}
+.hero-caption{display:flex;flex-direction:column;gap:7px;margin-top:42px;padding-top:12px;border-top:1px solid rgba(81,71,63,.45);width:230px;font-size:7px;letter-spacing:2.1px;color:#5c5046}
+.hero-photo{min-height:690px;background:#bfb2a4;position:relative}
+.hero-photo:before{content:"";position:absolute;inset:22px;border:1px solid rgba(255,255,255,.72);z-index:1;pointer-events:none}
+.hero-photo:after{content:"A STUDY IN NATURAL BEAUTY";position:absolute;z-index:2;right:35px;bottom:34px;color:#fff;font:8px var(--sans);letter-spacing:2.5px}
+.hero-photo img{filter:sepia(.13) saturate(.62) contrast(.94);object-position:center;transform:scale(1.02)}
+.btn{background:#332a24;border-color:#332a24;color:#f7f4ee;letter-spacing:2px}
+.btn:hover{background:transparent;border-color:#332a24;color:#332a24}
+.section{padding-top:108px;padding-bottom:108px}
+.eyebrow{font-size:8px;letter-spacing:3px;color:#8b7968}
+.heading{font-family:var(--serif);font-weight:400;letter-spacing:-1.5px}
+.intro .heading,.center .heading{font-size:clamp(52px,6vw,82px);line-height:.96}
+.intro .sub,.center .sub{font-size:12px;line-height:2;color:#766d64}
+.values{border:0;background:transparent;gap:0}
+.value{background:transparent;border-top:1px solid #cfc4b8;padding:28px 18px}
+.value b{font:400 43px var(--serif);color:#8b7968}
+.value span{font-size:8px;letter-spacing:1.8px;color:#766d64}
+.soft{background:#eee8df}
+.split{gap:10%}
+.photo{height:510px;background:#d9cfc2;position:relative}
+.photo:after{content:"";position:absolute;inset:13px;border:1px solid rgba(255,255,255,.8);pointer-events:none}
+.photo img{filter:sepia(.08) saturate(.68)}
+.split .heading{font-size:clamp(46px,5vw,68px);line-height:.98}
+.split .sub{font-size:12px;line-height:2}
+.cards{gap:12px}
+.card{background:#faf8f3;border:1px solid #ded5ca;padding:29px 25px;min-height:230px}
+.card:hover{background:#eee8df;border-color:#bcae9f}
+.card small{font-size:8px;letter-spacing:2px;color:#8b7968}
+.card h3{font:400 31px/1.05 var(--serif);margin:22px 0 12px}
+.card p{font-size:11px;line-height:1.95;color:#766d64}
+.card a{font-size:8px;letter-spacing:1.8px;border-color:#a99a89}
+.portfolio-folder{background:#faf8f3;border-color:#ded5ca;min-height:116px}
+.portfolio-folder:hover{background:#eee8df;border-color:#bcae9f}
+.folder-name{font:400 23px/1.12 var(--serif);color:#332a24}
+.folder-icon{color:#8b7968}
+.portfolio-thumb{filter:sepia(.1) saturate(.7)}
+.portfolio-folder small{color:#8b7968}
+.steps{gap:20px}
+.step{border-top:1px solid #bcae9f;padding-top:17px}
+.step strong{font:400 36px var(--serif);color:#8b7968}
+.step h3{font:400 26px var(--serif)}
+.step p{font-size:11px;line-height:1.95}
+.faq details{border-color:#ded5ca}
+summary{font:400 24px var(--serif)}
+.faq p{font-size:12px;line-height:1.9}
+.cta{background:#ded3c6;color:#332a24;padding:72px 5%}
+.cta h2{font:400 clamp(38px,5vw,60px)/1 var(--serif)}
+.cta p{color:#6f6256}
+.cta .btn{background:#332a24;color:#f7f4ee}
+.contact{background:#332a24;color:#f7f4ee}
+.contact .eyebrow{color:#c4b4a3}
+.contact .heading{font:400 clamp(50px,5.5vw,76px)/.95 var(--serif)}
+.contact .sub,.contact p{color:#d4c8bc}
+.contact-card{border:1px solid #716257}
+.contact-card .btn{background:#e8dfd4;color:#332a24;border-color:#e8dfd4}
+.footer{background:#251f1b;color:#c5b8aa}
+@media(max-width:760px){
+ .hero{grid-template-columns:1fr;min-height:0}
+ .hero-copy{padding:76px 7% 58px}
+ .editorial-hero-title{font-size:clamp(76px,18vw,112px)!important;letter-spacing:-3px!important}
+ .editorial-hero-title em{letter-spacing:-3px;margin-left:5%}
+ .hero-photo{min-height:440px}
+ .hero-photo:before{inset:14px}
+ .hero-caption{margin-top:30px}
+ .section{padding-top:78px;padding-bottom:78px}
+ .photo{height:390px}
+ .portfolio-folder{min-height:100px}
+ .portfolio-thumb{width:82px;height:76px;flex-basis:82px}
+ .cta{padding:58px 7%}
+}
+@media(max-width:480px){
+ .editorial-hero-title{font-size:70px!important}
+ .hero-photo{min-height:350px}
+ .portfolio-folder .folder-name{font-size:20px}
+}
+
 </style>
 </head>
 <body>
 <div class="announce">Miya Beauty Aesthetic · Personalised beauty, thoughtfully considered</div>
 <header><div class="nav"><a class="logo" href="#home">MIYA<small>BEAUTY AESTHETIC</small></a><button class="menu" aria-label="Toggle menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button><nav><a href="#home" data-page="home" class="active">Home</a><a href="#treatments" data-page="treatments">Treatments</a><a href="#results" data-page="results">Portfolio</a><a href="#about" data-page="about">About Us</a><a href="#contact" data-page="contact">Contact</a><a href="#contact" data-page="contact" class="book">Book a Consultation</a></nav><div class="language-switch" aria-label="Language selector"><button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button><span>|</span><button type="button" class="lang-btn selected" data-lang="cn" aria-pressed="true">CN</button></div></div></header>
 <main>
-<section id="home" class="panel active"><div class="hero"><div class="hero-copy"><span class="eyebrow">A considered approach to aesthetics</span><h1 class="heading">Refined beauty.<br>Confidently you.</h1><p>Thoughtful aesthetic treatments, personalised to your features and your goals. Discover a more considered approach to looking and feeling your best.</p><a class="btn" href="#treatments" data-page="treatments">Explore treatments →</a></div><div class="hero-photo"><img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=1400&q=85" alt="Calm beauty and skincare setting"></div></div><div class="section intro"><span class="eyebrow">The Miya philosophy</span><h2 class="heading">Beauty is personal.<br>Your care should be too.</h2><p class="sub">We believe in enhancing what makes you, you. Every consultation begins with listening, understanding your preferences and discussing thoughtful options.</p><div class="values"><div class="value"><b>01</b><span>Personalised attention</span></div><div class="value"><b>02</b><span>Informed decisions</span></div><div class="value"><b>03</b><span>Thoughtful care</span></div></div></div><div class="soft"><div class="section split"><div class="photo"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1000&q=85" alt="Skincare treatment environment"></div><div><span class="eyebrow">Discover Miya</span><h2 class="heading">A little more you,<br>never someone else.</h2><p class="sub">From facial balancing to skin-focused treatments, our approach is centred on your individual features, comfort and expectations. No one-size-fits-all beauty standards — just a conversation about what feels right for you.</p><a class="btn" href="#about" data-page="about">Get to know us →</a></div></div></div><div class="cta"><h2>Your beauty journey starts with a conversation.</h2><p>Tell us what you would like to explore. We will help you understand your options.</p><a class="btn" href="#contact" data-page="contact">Speak with Miya</a></div></section>
+<section id="home" class="panel active"><div class="hero"><div class="hero-copy"><span class="eyebrow">THE ART OF PERSONAL AESTHETICS</span><h1 class="heading editorial-hero-title"><span>QUIET</span><em>Beauty.</em></h1><p>Understated elegance. Thoughtful aesthetic care. A more personal expression of beauty, shaped around you.</p><div class="hero-caption"><span>MIYA BEAUTY AESTHETIC</span><span>BUKIT JALIL · KUALA LUMPUR</span></div><a class="btn" href="#treatments" data-page="treatments">Explore treatments →</a></div><div class="hero-photo"><img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=1400&q=85" alt="Calm beauty and skincare setting"></div></div><div class="section intro"><span class="eyebrow">The Miya philosophy</span><h2 class="heading">Beauty is personal.<br>Your care should be too.</h2><p class="sub">We believe in enhancing what makes you, you. Every consultation begins with listening, understanding your preferences and discussing thoughtful options.</p><div class="values"><div class="value"><b>01</b><span>Personalised attention</span></div><div class="value"><b>02</b><span>Informed decisions</span></div><div class="value"><b>03</b><span>Thoughtful care</span></div></div></div><div class="soft"><div class="section split"><div class="photo"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1000&q=85" alt="Skincare treatment environment"></div><div><span class="eyebrow">Discover Miya</span><h2 class="heading">A little more you,<br>never someone else.</h2><p class="sub">From facial balancing to skin-focused treatments, our approach is centred on your individual features, comfort and expectations. No one-size-fits-all beauty standards — just a conversation about what feels right for you.</p><a class="btn" href="#about" data-page="about">Get to know us →</a></div></div></div><div class="cta"><h2>Your beauty journey starts with a conversation.</h2><p>Tell us what you would like to explore. We will help you understand your options.</p><a class="btn" href="#contact" data-page="contact">Speak with Miya</a></div></section>
 <section id="treatments" class="panel"><div class="section"><span class="eyebrow">Our treatment menu</span><h1 class="heading">Treatments, thoughtfully chosen.</h1><p class="sub">Explore our areas of aesthetic focus. Suitability, expected outcomes, risks and aftercare are discussed during an individual consultation.</p><div class="cards"><article class="card"><small>01 / FACE</small><h3>Facial Balancing</h3><p>Personalised options to discuss facial proportions, definition and balance.</p><a href="#contact" data-page="contact">Enquire →</a></article><article class="card"><small>02 / LIPS</small><h3>Lip Enhancement</h3><p>A consultation-led approach to shape, proportion and your preferred look.</p><a href="#contact" data-page="contact">Enquire →</a></article><article class="card"><small>03 / SKIN</small><h3>Skin Quality</h3><p>Explore skin-focused options based on your skin concerns and goals.</p><a href="#contact" data-page="contact">Enquire →</a></article><article class="card"><small>04 / CONTOUR</small><h3>Contour & Definition</h3><p>Discuss suitable options for your individual facial anatomy and preferences.</p><a href="#contact" data-page="contact">Enquire →</a></article><article class="card"><small>05 / REFRESH</small><h3>Expression Lines</h3><p>Learn about available options, expected effects and important safety considerations.</p><a href="#contact" data-page="contact">Enquire →</a></article><article class="card"><small>06 / PLAN</small><h3>Personalised Plan</h3><p>Not sure where to start? Begin with a conversation about your priorities.</p><a href="#contact" data-page="contact">Book consultation →</a></article></div><p class="note">All treatments are subject to professional assessment and suitability. Results and duration vary between individuals. Not every treatment is suitable for every person.</p></div><div class="cta"><h2>Not sure which treatment is right for you?</h2><p>Start with a consultation — never feel pressured to choose a treatment.</p><a class="btn" href="#contact" data-page="contact">Make an enquiry</a></div></section>
 <section id="results" class="panel"><div class="section center"><span class="eyebrow">Miya Gallery</span><h1 class="heading">Portfolio</h1><p class="sub">Explore Miya's treatment collections and selected work.</p><div class="portfolio-folders">
 <a class="portfolio-folder" href="https://github.com/MiyabeautyAesthetic/miyabeautyaesthetic/tree/main/portfolio/01-signature-miya-lip-reshaping"><span class="folder-icon">▱</span><span class="folder-name" data-en="Signature Miya Lip Reshaping" data-cn="王牌玻尿酸丰唇">王牌玻尿酸丰唇</span><small>01</small><img class="portfolio-thumb" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAgMTIwIj48cmVjdCB3aWR0aD0iMTYwIiBoZWlnaHQ9IjEyMCIgZmlsbD0iI2VlZThlMCIvPjxwYXRoIGQ9Ik00OCA2OGMxMC0xNiAyMi0yMyAzMi0yM3MyMiA3IDMyIDIzYy0xMCAxMi0yMiAxOC0zMiAxOFM1OCA4MCA0OCA2OFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzhiNzc2ZCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTUwIDY4YzEyLTQgMjAtMTIgMzAtMTJzMTggOCAzMCAxMk02MiA2OGM4LTUgMTItNSAxOCAwIDYtNSAxMC01IDE4IDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2IxOGY4NSIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9zdmc+" alt="Lip enhancement editorial close-up" loading="lazy"></a>
@@ -321,7 +423,7 @@ const links=[...document.querySelectorAll('[data-page]')];function showPage(id,s
 const cnText = {
 "Miya Beauty Aesthetic · Personalised beauty, thoughtfully considered":"Miya Beauty Aesthetic · 专属美学 · 用心雕琢",
 "Home":"首页","Treatments":"项目介绍","Portfolio":"对比图","About Us":"关于我们","Contact":"联系我们","Book a Consultation":"预约咨询",
-"A considered approach to aesthetics":"专注美学 · 匠心呈现","Refined beauty.":"精致之美，","Confidently you.":"自信做自己。","Thoughtful aesthetic treatments, personalised to your features and your goals. Discover a more considered approach to looking and feeling your best.":"根据您的个人轮廓与需求，提供贴心的美学护理方案。以专业、细致的方式，陪伴您展现更好的自己。",
+"THE ART OF PERSONAL AESTHETICS":"专属美学 · 优雅呈现","QUIET":"静奢","Beauty.":"之美。","Understated elegance. Thoughtful aesthetic care. A more personal expression of beauty, shaped around you.":"低调优雅，细致美学护理。以专属方式，展现属于您的自然之美。","MIYA BEAUTY AESTHETIC":"MIYA 美学","BUKIT JALIL · KUALA LUMPUR":"吉隆坡 · Bukit Jalil",
 "Explore treatments →":"了解我们的项目 →","The Miya philosophy":"Miya 美学理念","Beauty is personal.":"美，因你而不同。","Your care should be too.":"护理也应专属于你。","We believe in enhancing what makes you, you. Every consultation begins with listening, understanding your preferences and discussing thoughtful options.":"我们相信，美不是改变自己，而是展现独一无二的你。每一次咨询，我们都会先聆听您的想法与需求，再为您讲解合适的选择。",
 "01":"01","Personalised attention":"专属贴心服务","02":"02","Informed decisions":"充分了解 · 安心选择","03":"03","Thoughtful care":"细致用心呵护","Discover Miya":"认识 Miya","A little more you,":"展现更美的自己，","never someone else.":"不必成为别人。","From facial balancing to skin-focused treatments, our approach is centred on your individual features, comfort and expectations. No one-size-fits-all beauty standards — just a conversation about what feels right for you.":"从面部轮廓调整到肌肤护理，我们重视您的个人特色、舒适度与期望。没有千篇一律的标准，只有适合您的美学建议。",
 "Get to know us →":"认识我们 →","Your beauty journey starts with a conversation.":"美丽旅程，从一次真诚沟通开始。","Tell us what you would like to explore. We will help you understand your options.":"告诉我们您感兴趣的项目，让我们为您介绍适合的选择。","Speak with Miya":"联系 Miya",
